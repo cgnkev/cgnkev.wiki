@@ -248,3 +248,7 @@ Ressources juridiques pour les particuliers et les TPE
 Ressources pour les étudiants en droit
 
 Tweets de @precisement  [link](http://www.precisement.org/blog/Any-Yahoo-Pipes-true-substitute-out-there.html)`
+
+
+***
+http://www.curata.com/blog/content-curation-tools-the-ultimate-list/
